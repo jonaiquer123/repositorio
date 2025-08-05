@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - CebaGan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="inicio.html">
+                <img src="images/logo.png" alt="CebaGan Logo">
+                <span class="brand-text">CebaGan</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicio.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre-nosotros.html">Sobre Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalogo.html">Catálogo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contactanos.html">Contáctanos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="equipo.html">Equipo</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contáctanos</h1>
+            <p class="page-subtitle">Estamos aquí para atender tus consultas, pedidos y brindarte la mejor atención personalizada.</p>
+        </div>
+    </section>
+
+    <!-- Información de Contacto -->
+    <section class="py-5">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4>Nuestra Ubicación</h4>
+                    <p>Nos encontramos estratégicamente ubicados en la región de Ica, Perú, aprovechando las condiciones climáticas ideales para la ganadería. Nuestras instalaciones modernas y tecnificadas están diseñadas para garantizar el bienestar animal y la calidad de nuestros productos.</p>
+                    <div class="contact-detail">
+                        <i class="fas fa-building me-2"></i>
+                        <strong>Av. Pachacútec Yupanqui 964, Parcona 11003</strong>
+                    </div>
+                </div>
+                
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h4>Atención Telefónica</h4>
+                    <p>Nuestro equipo de atención al cliente está disponible para resolver tus dudas, procesar pedidos y brindarte información detallada sobre nuestros productos y servicios. Contamos con profesionales especializados en ganadería y comercialización de carne premium.</p>
+                    <div class="contact-detail">
+                        <i class="fas fa-mobile-alt me-2"></i>
+                        <strong>932443986</strong>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-clock me-2"></i>
+                        <span>Lunes a Viernes: 8:00 AM - 6:00 PM</span>
+                    </div>
+                </div>
+                
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4>Correo Electrónico</h4>
+                    <p>Envíanos tus consultas, solicitudes de cotización o comentarios a través de nuestro correo electrónico. Nos comprometemos a responder en un plazo máximo de 24 horas hábiles, brindándote la información precisa que necesitas para tomar las mejores decisiones.</p>
+                    <div class="contact-detail">
+                        <i class="fas fa-at me-2"></i>
+                        <strong>cebagan20@gmail.com</strong>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-reply me-2"></i>
+                        <span>Respuesta en 24 horas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-form-container">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-paper-plane" style="font-size: 3rem; color: var(--primary-green); margin-bottom: 1rem;"></i>
+                            <h2>Envíanos tu Mensaje</h2>
+                            <p>Completa el formulario y nos pondremos en contacto contigo a la brevedad posible.</p>
+                        </div>
+                        
+                        <form id="contactForm" action="/contact" method="POST">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="nombre" class="form-label">
+                                        <i class="fas fa-user me-2"></i>Nombre Completo *
+                                    </label>
+                                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo" required>
+                                    <div class="invalid-feedback">Por favor ingresa tu nombre completo.</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="telefono" class="form-label">
+                                        <i class="fas fa-phone me-2"></i>Número de Teléfono *
+                                    </label>
+                                    <input type="tel" class="form-control" id="telefono" name="telefono" placeholder="Ej: 932443986" required>
+                                    <div class="invalid-feedback">Por favor ingresa un número de teléfono válido.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="email" class="form-label">
+                                    <i class="fas fa-envelope me-2"></i>Correo Electrónico *
+                                </label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="tu.email@ejemplo.com" required>
+                                <div class="invalid-feedback">Por favor ingresa un correo electrónico válido.</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="tipo_consulta" class="form-label">
+                                    <i class="fas fa-list me-2"></i>Tipo de Consulta
+                                </label>
+                                <select class="form-control" id="tipo_consulta" name="tipo_consulta">
+                                    <option value="">Selecciona el tipo de consulta</option>
+                                    <option value="cotizacion">Solicitud de Cotización</option>
+                                    <option value="productos">Información de Productos</option>
+                                    <option value="logistica">Distribución y Logística</option>
+                                    <option value="calidad">Certificaciones de Calidad</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">
+                                    <i class="fas fa-comment me-2"></i>Mensaje *
+                                </label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                <div class="invalid-feedback">Por favor ingresa tu mensaje.</div>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Enviar Mensaje
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Adicionales -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h4>Distribución y Logística</h4>
+                        <p>Contamos con un sistema logístico eficiente que garantiza la entrega oportuna de nuestros productos manteniendo la cadena de frío. Nuestros vehículos refrigerados están equipados con tecnología de monitoreo de temperatura para asegurar la frescura desde nuestras instalaciones hasta tu establecimiento.</p>
+                        <ul class="list-unstyled mt-3">
+                            <li><i class="fas fa-check-circle me-2" style="color: var(--primary-green);"></i>Entrega en 24-48 horas</li>
+                            <li><i class="fas fa-check-circle me-2" style="color: var(--primary-green);"></i>Cadena de frío garantizada</li>
+                            <li><i class="fas fa-check-circle me-2" style="color: var(--primary-green);"></i>Cobertura regional completa</li>
+                            <li><i class="fas fa-check-circle me-2" style="color: var(--primary-green);"></i>Seguimiento en tiempo real</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h4>Atención Personalizada</h4>
+                        <p>Nuestro equipo comercial está especializado en brindar asesoría técnica y comercial personalizada. Trabajamos de cerca con restaurantes, carnicerías y distribuidores para entender sus necesidades específicas y ofrecer soluciones a medida que optimicen su operación y satisfagan a sus clientes.</p>
+                        <ul class="list-unstyled mt-3">
+                            <li><i class="fas fa-check-circle me-2" style="color: var(--primary-green);"></i>Asesoría técnica especializada</li>
+                            <li><i class="fas fa-check-circle me-2" style="color: var(--primary-green);"></i>Planes de pago flexibles</li>
+                            <li><i class="fas fa-check-circle me-2" style="color: var(--primary-green);"></i>Descuentos por volumen</li>
+                            <li><i class="fas fa-check-circle me-2" style="color: var(--primary-green);"></i>Soporte post-venta</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Métodos de Contacto Adicionales -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Otros Métodos de Contacto</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="quality-card">
+                        <div class="quality-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h5>Citas Presenciales</h5>
+                        <p>Agenda una cita para visitar nuestras instalaciones y conocer de primera mano nuestros procesos productivos. Nuestro equipo técnico te brindará una visita guiada completa y resolverá todas tus consultas de manera personalizada.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="quality-card">
+                        <div class="quality-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h5>Videoconferencias</h5>
+                        <p>Solicita una reunión virtual para discutir tus requerimientos específicos, revisar cotizaciones detalladas o recibir capacitación sobre nuestros productos. Utilizamos plataformas seguras para garantizar la confidencialidad de la información.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="quality-card">
+                        <div class="quality-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h5>Contratos Comerciales</h5>
+                        <p>Desarrollamos acuerdos comerciales a largo plazo con condiciones preferenciales para clientes mayoristas. Nuestro equipo legal y comercial trabaja contigo para estructurar contratos que beneficien a ambas partes y aseguren el suministro continuo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-3">
+                    <h5>
+                        <i class="footer-icon fas fa-cow"></i>
+                        CebaGan
+                    </h5>
+                    <p>Ganadería de excelencia en Ica, Perú. Especializados en el engorde de ganado vacuno para la producción de carne de res premium con más de 13 años de experiencia.</p>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>
+                        <i class="footer-icon fas fa-address-book"></i>
+                        Contacto
+                    </h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>Av. Pachacútec Yupanqui 964, Parcona 11003</p>
+                    <p><i class="fas fa-phone me-2"></i>Teléfono: 932443986</p>
+                    <p><i class="fas fa-envelope me-2"></i>Email: cebagan20@gmail.com</p>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>
+                        <i class="footer-icon fas fa-clock"></i>
+                        Horarios
+                    </h5>
+                    <p><i class="fas fa-calendar-week me-2"></i>Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                    <p><i class="fas fa-calendar-day me-2"></i>Sábados: 8:00 AM - 12:00 PM</p>
+                    <p><i class="fas fa-calendar-times me-2"></i>Domingos: Cerrado</p>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>&copy; 2024 CebaGan. Todos los derechos reservados. | Desarrollado por el equipo de Ingeniería de Sistemas.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validación básica
+            const nombre = document.getElementById('nombre').value;
+            const telefono = document.getElementById('telefono').value;
+            const email = document.getElementById('email').value;
+            const mensaje = document.getElementById('mensaje').value;
+            
+            if (!nombre || !telefono || !email || !mensaje) {
+                alert('Por favor completa todos los campos obligatorios.');
+                return;
+            }
+            
+            // Enviar formulario
+            const formData = new FormData(this);
+            
+            fetch('/contact', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    alert('¡Mensaje enviado exitosamente! Nos pondremos en contacto contigo pronto.');
+                    this.reset();
+                } else {
+                    alert('Hubo un error al enviar el mensaje. Por favor intenta nuevamente.');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                alert('Hubo un error al enviar el mensaje. Por favor intenta nuevamente.');
+            });
+        });
+
+        // Animaciones al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos para animaciones
+        document.querySelectorAll('.contact-info-card, .feature-card, .quality-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
+

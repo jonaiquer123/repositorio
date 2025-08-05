@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - CebaGan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Estilos específicos para imágenes más grandes de ganado */
+        .cattle-card-large {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .cattle-card-large:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .cattle-card-large img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .cattle-grid-large {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="inicio.html">
+                <img src="images/logo.png" alt="CebaGan Logo">
+                <span class="brand-text">CebaGan</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicio.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre-nosotros.html">Sobre Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="catalogo.html">Catálogo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactanos.html">Contáctanos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="equipo.html">Equipo</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Catálogo de Productos</h1>
+            <p class="page-subtitle">Descubre nuestras razas de ganado premium y cortes de carne de la más alta calidad.</p>
+        </div>
+    </section>
+
+    <!-- Razas de Ganado Premium -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Razas de Ganado Premium</h2>
+            <p class="text-center mb-4">Seleccionamos las mejores razas para garantizar la calidad superior de nuestra carne.</p>
+            
+            <div class="cattle-grid-large">
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/ANGUS.png" alt="Angus">
+                    <div class="text-center p-3">
+                        <h5>Angus</h5>
+                    </div>
+                </div>
+                
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/BRAHMAN.png" alt="Brahman">
+                    <div class="text-center p-3">
+                        <h5>Brahman</h5>
+                    </div>
+                </div>
+                
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/BRANGUS.png" alt="Brangus">
+                    <div class="text-center p-3">
+                        <h5>Brangus</h5>
+                    </div>
+                </div>
+                
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/CHAROLAIS.png" alt="Charolais">
+                    <div class="text-center p-3">
+                        <h5>Charolais</h5>
+                    </div>
+                </div>
+                
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/HEREFORD.png" alt="Hereford">
+                    <div class="text-center p-3">
+                        <h5>Hereford</h5>
+                    </div>
+                </div>
+                
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/HOLSTEIN.png" alt="Holstein">
+                    <div class="text-center p-3">
+                        <h5>Holstein</h5>
+                    </div>
+                </div>
+                
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/LIMOUSIN.png" alt="Limousin">
+                    <div class="text-center p-3">
+                        <h5>Limousin</h5>
+                    </div>
+                </div>
+                
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/PARDO%20SUIZO.png" alt="Pardo Suizo">
+                    <div class="text-center p-3">
+                        <h5>Pardo Suizo</h5>
+                    </div>
+                </div>
+                
+                <div class="cattle-card-large">
+                    <img src="RazasdeGanado/SIMMENTAL.png" alt="Simmental">
+                    <div class="text-center p-3">
+                        <h5>Simmental</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cortes de Carne Premium -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Cortes de Carne Premium</h2>
+            <p class="text-center mb-4">Ofrecemos los mejores cortes de carne con calidad garantizada y precios competitivos.</p>
+            
+            <div class="meat-grid">
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/SOLOMILLO.png" alt="Solomillo">
+                    <div class="meat-price">S/ 45.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Solomillo</h5>
+                        <p>Corte premium de textura tierna y sabor excepcional, ideal para preparaciones gourmet y ocasiones especiales.</p>
+                    </div>
+                </div>
+                
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/LOMO.png" alt="Lomo">
+                    <div class="meat-price">S/ 38.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Lomo</h5>
+                        <p>Corte magro y jugoso, perfecto para asados y parrillas, con un equilibrio ideal entre sabor y terneza.</p>
+                    </div>
+                </div>
+                
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/COSTILLAR.png" alt="Costillar">
+                    <div class="meat-price">S/ 32.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Costillar</h5>
+                        <p>Corte tradicional con hueso, ideal para asados familiares y barbacoas, con sabor intenso y jugosidad.</p>
+                    </div>
+                </div>
+                
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/CHULETA.png" alt="Chuleta">
+                    <div class="meat-price">S/ 35.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Chuleta</h5>
+                        <p>Corte versátil con hueso, perfecto para freír o asar, con una combinación perfecta de carne y grasa.</p>
+                    </div>
+                </div>
+                
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/FALDA.png" alt="Falda">
+                    <div class="meat-price">S/ 28.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Falda</h5>
+                        <p>Corte económico y sabroso, ideal para guisos, estofados y preparaciones de cocción lenta y prolongada.</p>
+                    </div>
+                </div>
+                
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/PALETA.png" alt="Paleta">
+                    <div class="meat-price">S/ 30.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Paleta</h5>
+                        <p>Corte versátil y económico, perfecto para mechado, guisos y preparaciones tradicionales de la cocina peruana.</p>
+                    </div>
+                </div>
+                
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/CHURRASCO.png" alt="Churrasco">
+                    <div class="meat-price">S/ 40.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Churrasco</h5>
+                        <p>Corte especial para parrilla, con marmoleo perfecto que garantiza jugosidad y sabor intenso en cada bocado.</p>
+                    </div>
+                </div>
+                
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/BIFE%20ANCHO.png" alt="Bife Ancho">
+                    <div class="meat-price">S/ 42.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Bife Ancho</h5>
+                        <p>Corte premium con excelente marmoleo, ideal para parrillas y asados, con sabor robusto y textura tierna.</p>
+                    </div>
+                </div>
+                
+                <div class="meat-card">
+                    <img src="CORTESDECARNE/SANCOCHADO.png" alt="Sancochado">
+                    <div class="meat-price">S/ 25.00/kg</div>
+                    <div class="meat-info">
+                        <h5>Sancochado</h5>
+                        <p>Corte tradicional peruano, perfecto para el plato típico sancochado y otras preparaciones hervidas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garantía de Calidad -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Garantía de Calidad</h2>
+            <p class="text-center mb-4">Nuestro compromiso con la excelencia en cada producto que ofrecemos.</p>
+            
+            <div class="quality-grid">
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h5>Certificación SENASA</h5>
+                    <p>Todos nuestros productos cuentan con certificación SENASA que garantiza el cumplimiento de estándares sanitarios y de inocuidad alimentaria. Nuestros procesos están auditados regularmente para asegurar la máxima calidad y seguridad en cada corte de carne que producimos y comercializamos en el mercado regional.</p>
+                </div>
+                
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h5>Trazabilidad Completa</h5>
+                    <p>Implementamos un sistema de trazabilidad integral que permite rastrear cada producto desde su origen hasta el consumidor final. Registramos información detallada sobre alimentación, sanidad, procesamiento y distribución, garantizando transparencia total y confianza en nuestros productos cárnicos de alta calidad.</p>
+                </div>
+                
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h5>Cadena de Frío</h5>
+                    <p>Mantenemos una cadena de frío ininterrumpida desde el procesamiento hasta la entrega final mediante vehículos refrigerados y sistemas de monitoreo de temperatura. Esta tecnología avanzada preserva la frescura, textura y propiedades nutricionales de nuestros productos cárnicos durante todo el proceso de distribución.</p>
+                </div>
+                
+                <div class="quality-card">
+                    <div class="quality-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h5>Control Veterinario</h5>
+                    <p>Nuestro ganado recibe atención veterinaria especializada con programas preventivos de vacunación, desparasitación y monitoreo sanitario continuo. Este cuidado profesional garantiza la salud animal y la calidad superior de la carne, cumpliendo con los más altos estándares de bienestar animal y producción responsable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-3">
+                    <h5>
+                        <i class="footer-icon fas fa-cow"></i>
+                        CebaGan
+                    </h5>
+                    <p>Ganadería de excelencia en Ica, Perú. Especializados en el engorde de ganado vacuno para la producción de carne de res premium con más de 13 años de experiencia.</p>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>
+                        <i class="footer-icon fas fa-address-book"></i>
+                        Contacto
+                    </h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>Av. Pachacútec Yupanqui 964, Parcona 11003</p>
+                    <p><i class="fas fa-phone me-2"></i>Teléfono: 932443986</p>
+                    <p><i class="fas fa-envelope me-2"></i>Email: cebagan20@gmail.com</p>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>
+                        <i class="footer-icon fas fa-clock"></i>
+                        Horarios
+                    </h5>
+                    <p><i class="fas fa-calendar-week me-2"></i>Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                    <p><i class="fas fa-calendar-day me-2"></i>Sábados: 8:00 AM - 12:00 PM</p>
+                    <p><i class="fas fa-calendar-times me-2"></i>Domingos: Cerrado</p>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>&copy; 2024 CebaGan. Todos los derechos reservados. | Desarrollado por el equipo de Ingeniería de Sistemas.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Animaciones al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos para animaciones
+        document.querySelectorAll('.cattle-card-large, .meat-card, .quality-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
+
